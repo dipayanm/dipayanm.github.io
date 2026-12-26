@@ -234,6 +234,13 @@ h2 {
   margin: 0 0 1rem;
 }
 
+/* Thin rule between parts of a page */
+main hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 1.8rem 0;
+}
+
 /* News */
 
 .news-list {
